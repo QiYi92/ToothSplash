@@ -1,0 +1,80 @@
+{
+  "api": 1,
+  "version": "1.0.1",
+  "entry": "main.py",
+  "id": "tooth-splash",
+  "lightgun": "v1.3",
+  "resolutions": [
+    "960x540",
+    "1280x720",
+    "1600x900",
+    "1920x1080"
+  ],
+  "recommended": "1280x720",
+  "name": "冲牙大作战",
+  "english": "Tooth Splash",
+  "genre": "休闲射击",
+  "players": "单人",
+  "modes": "计分 / 闯关",
+  "hero": "art/splash.webp",
+  "cover": "art/cover.webp",
+  "guide": [
+    [
+      "光枪模式",
+      "用鼠标选择模式，水平对准屏幕中央，让镜头看到完整白框。跟随绿色准星瞄准，准备 2 秒后自动喷水，移出画面即停。"
+    ],
+    [
+      "鼠标模式",
+      "在玩法指南右侧的游戏设置里选择鼠标，即使接着光枪也能用鼠标瞄准，按住左键或空格喷水。"
+    ],
+    [
+      "计分模式",
+      "在 60 秒内清除细菌和污垢。黄菌探头时才能命中，水流能同时击中重叠目标。"
+    ],
+    [
+      "闯关模式",
+      "每关限时 60 秒，消灭全部目标后进入下一关。连续通过三关后，按总用时排名。"
+    ],
+    [
+      "暂停与退出",
+      "点击右上角暂停或按 Esc。光枪模式也可右键暂停，选「结束游戏」直接回大厅。"
+    ]
+  ],
+  "media": "media/tooth-splash.webm",
+  "clips": [
+    {
+      "name": "完整玩法演示",
+      "art": "art/cover.webp",
+      "start": 0,
+      "end": 47.433
+    },
+    {
+      "name": "计分模式 · 限时挑战",
+      "art": "art/score.jpg",
+      "start": 1.5,
+      "end": 19.667
+    },
+    {
+      "name": "闯关模式 · BOSS 对决",
+      "art": "art/boss.webp",
+      "start": 19.667,
+      "end": 39.567
+    },
+    {
+      "name": "战绩结算与排行榜",
+      "art": "art/cup.webp",
+      "start": 39.567,
+      "end": 47.433
+    }
+  ],
+  "files": [
+    "main.py",
+    "art.py",
+    "ranking.py",
+    "controls.py",
+    "game.py",
+    "art",
+    "media",
+    "assets"
+  ]
+}
